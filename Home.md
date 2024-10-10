@@ -132,7 +132,7 @@ Efficiency: It saves time by getting straight to the point, reducing the need fo
 Optimization: Helps maximize the AI's potential by leveraging its strengths, ensuring you get the best possible output.
 
 2. Provide an example of a vague prompt and then improve it by making it clear, specific, and concise. Explain why the improved prompt is more effective.
-   Vague Prompt: "Tell me about global warming."
+   ANS: Vague Prompt: "Tell me about global warming."
 
    Improved Prompt: "Explain the primary causes of global warming and how they contribute to climate change. Include examples of human activities that exacerbate the problem."
 
